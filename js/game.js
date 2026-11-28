@@ -330,6 +330,35 @@
     updateZoneWeatherAlert();
   }
 
+  async function loadStaticDailyWeather(options = {}) {
+    try {
+      const response = await fetch('./data/weather.json', { cache: 'no-store' });
+      if (!response.ok) return false;
+      const data = await response.json();
+      if (!data || !data.weather || !WEATHER_PRESETS[data.weather]) return false;
+
+      const tempPart = typeof data.temperatureC === 'number' ? ` · ${data.temperatureC}°C` : '';
+      const sourceLabel = data.updatedAt ? `Gemini 12:00${tempPart}` : 'Decyzja Gemini';
+
+      applyWeather(data.weather, {
+        source: sourceLabel,
+        title: data.title,
+        summary: data.summary,
+        effectLabel: data.effectLabel,
+        professorQuote: options.announceQuote ? data.professorQuote : '',
+        silent: Boolean(options.silent)
+      });
+
+      if (options.staticNotice && weatherVerdictEl) {
+        weatherVerdictEl.classList.remove('is-error');
+        weatherVerdictEl.textContent = `GitHub Pages (aktualizacja 12:00): ${data.summary || WEATHER_PRESETS[data.weather].summary}`;
+      }
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
   async function requestGeminiWeather(customPrompt = '') {
     if (isFetchingWeather) return;
     isFetchingWeather = true;
@@ -353,6 +382,13 @@
           zone: currentZoneName
         })
       });
+
+      // Na statycznym GitHub Pages brak endpointu /api/weather (404/405) — wczytaj codzienny plik data/weather.json z GitHub Actions
+      if (response.status === 404 || response.status === 405) {
+        const loaded = await loadStaticDailyWeather({ announceQuote: true, staticNotice: true });
+        if (loaded) return;
+        throw new Error('Brak pliku data/weather.json z codzienną pogodą Gemini.');
+      }
 
       const data = await response.json().catch(() => ({}));
       if (!response.ok) {
@@ -1786,9 +1822,10 @@
     requestAnimationFrame(gameLoop);
   }
 
-  // Inicjalizacja początkowa
+  // Inicjalizacja początkowa (najpierw próba wczytania codziennej decyzji z data/weather.json dla GitHub Pages)
   initWeatherParticles();
   spawnItems();
   applyWeather('cloudy', { source: 'Standardowa aura', silent: true });
+  loadStaticDailyWeather({ silent: true });
   requestAnimationFrame(gameLoop);
 })();

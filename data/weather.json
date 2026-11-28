@@ -1,0 +1,11 @@
+{
+  "weather": "cloudy",
+  "title": "Zachmurzenie · Standard ALK",
+  "summary": "Umiarkowana aura nad ul. Jagiellońską — standardowe warunki polowania na ECTS.",
+  "effectLabel": "Umiarkowana aura · Standardowe warunki na kampusie",
+  "professorQuote": "„Umiarkowana pogoda w Warszawie, żadnych wymówek — proszę oddawać indeksy!”",
+  "model": "gemini-3.1-flash-lite",
+  "location": "Warszawa · Kampus ALK",
+  "temperatureC": null,
+  "updatedAt": null
+}

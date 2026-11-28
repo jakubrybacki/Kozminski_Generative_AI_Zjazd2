@@ -1,0 +1,88 @@
+name: Codzienna Pogoda Gemini i Publikacja GitHub Pages
+
+on:
+  # Automatyczne uruchomienie raz na dobę o 12:00 czasu polskiego (CET = UTC+1 -> 11:00 UTC).
+  # W czasie letnim (CEST = UTC+2) zmień na '0 10 * * *', aby utrzymać dokładnie 12:00 w Warszawie.
+  schedule:
+    - cron: '0 11 * * *'
+
+  # Ręczne uruchomienie z zakładki Actions w GitHub
+  workflow_dispatch:
+
+  # Publikacja przy każdym pushu na gałąź main
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'data/weather.json'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-weather-deploy
+  cancel-in-progress: false
+
+jobs:
+  update-weather-and-build:
+    name: Pobierz pogodę (Gemini Flash-Lite) i przygotuj GitHub Pages
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Pobierz kod repozytorium
+        uses: actions/checkout@v4
+
+      - name: Skonfiguruj Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Zainstaluj zależności (@google/genai)
+        run: npm install --no-audit --no-fund
+
+      - name: Pobierz pogodę Warszawy i zapytaj Gemini (gemini-3.1-flash-lite)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/update-weather.mjs
+
+      - name: Zapisz zaktualizowaną pogodę w repozytorium (data/weather.json)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weather.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(weather): codzienna aktualizacja pogody Gemini (12:00)"
+            git push
+          else
+            echo "Brak zmian w data/weather.json"
+          fi
+
+      - name: Przygotuj statyczny pakiet gry dla GitHub Pages (bez plików serwerowych i .env)
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html _site/
+          cp -r css js data _site/
+
+      - name: Skonfiguruj GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prześlij artefakt GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Wdróż na GitHub Pages
+    needs: update-weather-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Publikuj na GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

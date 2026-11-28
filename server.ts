@@ -3,7 +3,7 @@ import express from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { createServer as createViteServer } from 'vite';
-import { GoogleGenAI, ThinkingLevel, Type } from '@google/genai';
+import { GoogleGenAI, Type } from '@google/genai';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -75,11 +75,10 @@ async function startServer() {
         : `Brak ręcznego opisu gracza. Obecna strefa: ${rawZone}. Zebrane ECTS: ${ects}/30. Poprzednia pogoda: ${currentWeather}. Losowy kontekst czasu: ${new Date().toISOString()}. Zdecyduj o nowej dynamicznej pogodzie na kampusie ALK (preferuj zmianę względem "${currentWeather}").`;
 
       const response = await ai.models.generateContent({
-        model: 'gemini-4-hydrogen',
+        model: 'gemini-3.1-flash-lite',
         contents: userContent,
         config: {
           systemInstruction,
-          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
           responseMimeType: 'application/json',
           responseSchema: {
             type: Type.OBJECT,
@@ -156,6 +155,7 @@ async function startServer() {
   } else {
     app.use('/css', express.static(path.join(__dirname, 'css')));
     app.use('/js', express.static(path.join(__dirname, 'js')));
+    app.use('/data', express.static(path.join(__dirname, 'data')));
     app.use(express.static(path.join(__dirname, 'dist')));
     app.get('*', (_req, res) => {
       res.sendFile(path.join(__dirname, 'dist', 'index.html'));
