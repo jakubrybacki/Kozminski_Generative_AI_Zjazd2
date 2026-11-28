@@ -39,8 +39,11 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Zainstaluj zależności (@google/genai)
-        run: npm install --no-audit --no-fund
+      - name: Zainstaluj zależności (@google/genai i dotenv)
+        run: |
+          mv package.json package.json.bak
+          npm install --no-save --no-package-lock --no-audit --no-fund @google/genai dotenv
+          mv package.json.bak package.json
 
       - name: Pobierz pogodę Warszawy i zapytaj Gemini (gemini-3.1-flash-lite)
         env:
