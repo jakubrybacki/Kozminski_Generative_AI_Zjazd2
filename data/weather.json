@@ -1,11 +1,11 @@
 {
   "weather": "cloudy",
-  "title": "Zachmurzenie · Standard ALK",
-  "summary": "Umiarkowana aura nad ul. Jagiellońską — standardowe warunki polowania na ECTS.",
-  "effectLabel": "Umiarkowana aura · Standardowe warunki na kampusie",
-  "professorQuote": "„Umiarkowana pogoda w Warszawie, żadnych wymówek — proszę oddawać indeksy!”",
+  "title": "Pochmurne popołudnie na ALK",
+  "summary": "Niebo nad budynkiem D szczelnie zakryły chmury, tworząc typowy klimat do nauki.",
+  "effectLabel": "Standardowe warunki na kampusie",
+  "professorQuote": "„Pogoda idealna, by wreszcie skupić się na wykładach, a nie na wyglądaniu przez okno.”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": null,
-  "updatedAt": null
+  "temperatureC": -2.4,
+  "updatedAt": "2026-11-28T13:55:04.239Z"
 }
