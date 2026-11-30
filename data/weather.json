@@ -1,11 +1,11 @@
 {
   "weather": "night",
-  "title": "Nocne sesyjne wyzwanie",
-  "summary": "Zapadł zmrok, a studenci wciąż walczą o ECTS w świetle monitorów.",
-  "effectLabel": "Zmniejszona widoczność, ukryte skróty na kampusie.",
-  "professorQuote": "„O tej porze najlepiej widać różnicę między wiedzą a jej brakiem, studencie!”",
+  "title": "Nocne Zakuwanie w Bibliotece",
+  "summary": "Nad kampusem zapadł zmrok, sprzyjający skupieniu podczas nocnej sesji w bibliotece.",
+  "effectLabel": "Niska widoczność, zwiększone skupienie gracza.",
+  "professorQuote": "„W tej ciszy nocnej najlepiej widać, kto faktycznie przeczytał sylabus, a kto tylko udawał.”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": -3.8,
-  "updatedAt": "2026-11-29T19:08:28.689Z"
+  "temperatureC": -5,
+  "updatedAt": "2026-11-30T23:58:02.704Z"
 }
