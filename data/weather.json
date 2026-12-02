@@ -1,11 +1,11 @@
 {
-  "weather": "night",
-  "title": "Nocne Zakuwanie w Bibliotece",
-  "summary": "Nad kampusem zapadł zmrok, sprzyjający skupieniu podczas nocnej sesji w bibliotece.",
-  "effectLabel": "Niska widoczność, zwiększone skupienie gracza.",
-  "professorQuote": "„W tej ciszy nocnej najlepiej widać, kto faktycznie przeczytał sylabus, a kto tylko udawał.”",
+  "weather": "sunny",
+  "title": "Słoneczny poranek w ALK",
+  "summary": "Niebo jest niemal bezchmurne, co tworzy idealne warunki do nauki na kampusie.",
+  "effectLabel": "Zwiększona prędkość poruszania się i lepsza koncentracja.",
+  "professorQuote": "„Słońce świeci, a wiedza w głowach studentów jakoś nadal w cieniu – czas na niezapowiedzianą kartkówkę!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": -5,
-  "updatedAt": "2026-11-30T23:58:02.704Z"
+  "temperatureC": -3.8,
+  "updatedAt": "2026-12-02T08:36:17.756Z"
 }
