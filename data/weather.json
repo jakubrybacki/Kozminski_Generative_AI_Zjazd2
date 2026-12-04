@@ -1,11 +1,11 @@
 {
-  "weather": "sunny",
-  "title": "Słoneczny poranek w ALK",
-  "summary": "Niebo jest niemal bezchmurne, co tworzy idealne warunki do nauki na kampusie.",
-  "effectLabel": "Zwiększona prędkość poruszania się i lepsza koncentracja.",
-  "professorQuote": "„Słońce świeci, a wiedza w głowach studentów jakoś nadal w cieniu – czas na niezapowiedzianą kartkówkę!”",
+  "weather": "night",
+  "title": "Nocne Zakuwanie",
+  "summary": "Zapada zmrok, czas na intensywną naukę przed egzaminami.",
+  "effectLabel": "Ograniczone pole widzenia, zwiększony stres",
+  "professorQuote": "„Studenci, po godzinach uczelnia nie śpi, a ja widzę każdy niedoczytany rozdział w waszych oczach!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": -3.8,
-  "updatedAt": "2026-12-02T08:36:17.756Z"
+  "temperatureC": 1.1,
+  "updatedAt": "2026-12-04T19:38:51.463Z"
 }
