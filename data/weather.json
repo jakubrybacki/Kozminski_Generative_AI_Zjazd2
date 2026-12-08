@@ -1,11 +1,11 @@
 {
   "weather": "night",
   "title": "Nocne Zakuwanie",
-  "summary": "Zapadł zmrok, a biblioteka ALK jest jedynym miejscem, gdzie wciąż tli się nadzieja na ECTS.",
-  "effectLabel": "Ograniczona widoczność, skupienie na nauce",
-  "professorQuote": "„Przy tej godzinie i tak nikt nie pamięta definicji z pierwszego wykładu. Powodzenia w ciemności!”",
+  "summary": "Jest ciemna noc, kampus pogrążony w mroku sprzyja nauce do egzaminów.",
+  "effectLabel": "Widoczność ograniczona, bonus do skupienia.",
+  "professorQuote": "„O tej porze tylko najwięksi pasjonaci ekonomii nie śpią – albo ci, co zawalili termin!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": 0,
-  "updatedAt": "2026-12-06T19:07:19.120Z"
+  "temperatureC": 0.7,
+  "updatedAt": "2026-12-08T00:23:23.452Z"
 }
