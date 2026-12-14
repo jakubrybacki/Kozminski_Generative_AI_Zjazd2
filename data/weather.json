@@ -1,11 +1,11 @@
 {
   "weather": "night",
-  "title": "Nocne Zakuwanie",
-  "summary": "Kampus spowity jest ciemnością, sprzyjającą intensywnej nauce w bibliotece pod osłoną gwiazd.",
-  "effectLabel": "Zmniejszona widoczność na mapie kampusu",
-  "professorQuote": "„Czy wy naprawdę myślicie, że ECTSy same wskoczą do indeksu, gdy księżyc w pełni?”",
+  "title": "Nocne zakuwanie",
+  "summary": "Kampus spowiła głęboka noc, najwyższy czas zamknąć się w bibliotece.",
+  "effectLabel": "Większa trudność w wykrywaniu wrogów",
+  "professorQuote": "„O tej godzinie to tylko ja i Państwa zaległości w nauce powinniśmy być w budynku.”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": -1.4,
-  "updatedAt": "2026-12-13T02:38:43.984Z"
+  "temperatureC": -3.9,
+  "updatedAt": "2026-12-14T02:23:36.521Z"
 }
