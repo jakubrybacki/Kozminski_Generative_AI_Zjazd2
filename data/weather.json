@@ -1,11 +1,11 @@
 {
-  "weather": "night",
-  "title": "Nocne zakuwanie",
-  "summary": "Kampus spowiła głęboka noc, najwyższy czas zamknąć się w bibliotece.",
-  "effectLabel": "Większa trudność w wykrywaniu wrogów",
-  "professorQuote": "„O tej godzinie to tylko ja i Państwa zaległości w nauce powinniśmy być w budynku.”",
+  "weather": "sunny",
+  "title": "Złocisty poranek na Jagiellońskiej",
+  "summary": "Bezchmurne niebo i pełne słońce wprowadzają idealną atmosferę do nauki na kampusie.",
+  "effectLabel": "Zwiększona przyczepność i lepsza koncentracja.",
+  "professorQuote": "„Przy takim słońcu mam nadzieję, że wasza wiedza będzie równie jasna co ten poranek. Nie zawiedźcie mnie!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": -3.9,
-  "updatedAt": "2026-12-14T02:23:36.521Z"
+  "temperatureC": -2.1,
+  "updatedAt": "2026-12-15T08:23:53.352Z"
 }
