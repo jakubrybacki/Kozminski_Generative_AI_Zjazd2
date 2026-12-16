@@ -1,11 +1,11 @@
 {
-  "weather": "sunny",
-  "title": "Złocisty poranek na Jagiellońskiej",
-  "summary": "Bezchmurne niebo i pełne słońce wprowadzają idealną atmosferę do nauki na kampusie.",
-  "effectLabel": "Zwiększona przyczepność i lepsza koncentracja.",
-  "professorQuote": "„Przy takim słońcu mam nadzieję, że wasza wiedza będzie równie jasna co ten poranek. Nie zawiedźcie mnie!”",
+  "weather": "night",
+  "title": "Nocne Zakuwanie",
+  "summary": "Jest ciemno, więc studenci muszą korzystać z oświetlonego kampusu do nauki.",
+  "effectLabel": "Ograniczone pole widzenia, premia do zakuwania.",
+  "professorQuote": "„W nocy wiedza wchodzi najlepiej, bo nie ma nikogo, kto mógłby przeszkadzać w sesji.”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": -2.1,
-  "updatedAt": "2026-12-15T08:23:53.352Z"
+  "temperatureC": 3.4,
+  "updatedAt": "2026-12-16T04:58:13.422Z"
 }
