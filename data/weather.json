@@ -1,11 +1,11 @@
 {
   "weather": "night",
-  "title": "Nocne Zakuwanie w Bibliotece",
-  "summary": "Zapada zmrok nad kampusem, idealna pora na intensywną naukę pod osłoną gwiazd.",
-  "effectLabel": "Widoczność ograniczona, bonus do skupienia w bibliotece.",
-  "professorQuote": "„Studenci, noc jest po to, by studiować przypisy, a nie by spać w akademikach!”",
+  "title": "Nocne sesyjne zakuwanie",
+  "summary": "Ciemność spowiła kampus ALK, studenci mobilizują siły pod osłoną nocnych gwiazd.",
+  "effectLabel": "Lepsza koncentracja przy oknach biblioteki",
+  "professorQuote": "„W nocy wiedza wchodzi szybciej, ale proszę nie spać na biurku podczas mojego wykładu!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": 8.5,
-  "updatedAt": "2026-12-20T16:00:03.386Z"
+  "temperatureC": 6.4,
+  "updatedAt": "2026-12-21T20:07:34.356Z"
 }
