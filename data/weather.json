@@ -1,11 +1,11 @@
 {
   "weather": "night",
-  "title": "Nocne Zakuwanie w ALK",
-  "summary": "Jest ciemno, więc kampusem zawładnęły gwiazdy i studenci szukający ostatnich punktów ECTS.",
-  "effectLabel": "Ograniczona widoczność, wykrywanie studentów trudniejsze.",
-  "professorQuote": "„O tej porze biblioteka jest jedynym miejscem, gdzie teoria gier staje się rzeczywistością.”",
+  "title": "Nocne zakuwanie",
+  "summary": "Zapada zmrok, a kampus ALK pogrąża się w świetle gwiazd i lamp bibliotecznych.",
+  "effectLabel": "Podwyższona trudność, ale szybsze czytanie notatek.",
+  "professorQuote": "„Studenci, czy wy nie macie domów? Biblioteka nie jest waszym akademikiem!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": 5.7,
-  "updatedAt": "2026-12-22T17:53:21.532Z"
+  "temperatureC": 5,
+  "updatedAt": "2026-12-23T17:46:44.941Z"
 }
