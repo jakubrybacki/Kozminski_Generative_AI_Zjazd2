@@ -1,11 +1,11 @@
 {
   "weather": "night",
-  "title": "Nocne sesje na uczelni",
-  "summary": "Zapadł zmrok, a biblioteka ALK jest jedynym miejscem, gdzie wciąż płonie światło wiedzy.",
-  "effectLabel": "Ograniczone pole widzenia, łatwiejsza skradanka.",
-  "professorQuote": "„W nocy studenci nie śpią, tylko desperacko uczą się na termin zerowy!”",
+  "title": "Nocne zakuwanie",
+  "summary": "Słońce zaszło nad Jagiellońską, czas na nocną sesję w bibliotece.",
+  "effectLabel": "Ograniczona widoczność, większy fokus na notatkach.",
+  "professorQuote": "„O tej porze wiedza wchodzi najlepiej, o ile nie zaśniecie nad podręcznikiem!”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": 4.1,
-  "updatedAt": "2026-12-25T17:31:57.154Z"
+  "temperatureC": 3.3,
+  "updatedAt": "2026-12-26T16:48:01.990Z"
 }
