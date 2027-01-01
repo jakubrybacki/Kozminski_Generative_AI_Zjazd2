@@ -1,11 +1,11 @@
 {
   "weather": "night",
-  "title": "Nocne Zaliczenie",
-  "summary": "Po zapadnięciu zmroku kampus ALK zamienia się w ciche miejsce intensywnej nauki do egzaminów.",
-  "effectLabel": "Ograniczona widoczność, zwiększony bonus nauki.",
-  "professorQuote": "„W nocy wiedza wchodzi najlepiej, o ile nie zaśniecie państwo nad skryptem z finansów.”",
+  "title": "Nocne zakuwanie w ALK",
+  "summary": "Zapadł zmrok, a biblioteka w budynku głównym jest ostatnim bastionem wiedzy.",
+  "effectLabel": "Ograniczone pole widzenia, premia do skradania.",
+  "professorQuote": "„Przy tej godzinie i tak nikt nie zda, chyba że wykuje na pamięć cały kodeks.”",
   "model": "gemini-3.1-flash-lite",
   "location": "Warszawa · Kampus ALK",
-  "temperatureC": 6.8,
-  "updatedAt": "2026-12-31T18:30:58.354Z"
+  "temperatureC": 3.1,
+  "updatedAt": "2027-01-01T18:46:44.612Z"
 }
